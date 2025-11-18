@@ -1,0 +1,14 @@
+# байтові файли
+*.pyc
+
+# віртуальне середовище
+myvenv/
+venv/
+.env/
+
+# кеш Django
+__pycache__/
+
+# файли IDE
+.idea/
+.vscode/
